@@ -6,10 +6,27 @@
 @media(max-width:920px){.cover-grid{gap:1rem}.spread{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:1rem}}
 @media(max-width:710px){body{font-size:1.14rem}.cover-grid,.spread{grid-template-columns:1fr;gap:.85rem}.page-wrap{width:min(100% - 1.45rem,72rem);padding:1rem 0 1.5rem}.route a{grid-template-columns:1.6rem minmax(0,1fr)}.route-time{grid-column:2}.book-controls{gap:.3rem;padding:.45rem .6rem}.book-controls button{padding:.25rem .45rem}.book-status{font-size:.84rem}.book-status small{display:none}.review th{width:5.1rem}.book-top{padding:.45rem .65rem}.page-art{margin-top:.1rem}}
 @media print{.book-ready body{display:block;height:auto;overflow:visible;background:#fff}.book-ready .book-top,.book-ready .book-controls{display:none}.book-ready .book-viewport,.book-ready .book-track,.book-ready .book-page{display:block;height:auto;overflow:visible;scrollbar-gutter:auto}.book-page{break-before:page}.book-page:first-child{break-before:auto}.page-wrap{width:100%;padding:0}.shotline,.frame{break-inside:avoid}.start-link{display:none}body{font-size:11pt}.spread{grid-template-columns:1.6fr 1fr}.frame img{max-height:12cm;object-fit:contain}}
-.appshots{display:flex;flex-wrap:wrap;gap:.75rem;margin:.65rem 0 0;align-items:flex-start}.appshot{margin:0;width:min(100%,12.1rem)}.appshot a{display:block}.appshot img{display:block;width:100%;height:auto;border:4px solid #17334d;border-radius:.9rem;background:#17334d}.appshot figcaption{font-size:.98rem;line-height:1.45;margin:.3rem 0 0}.appshot.wide{width:min(100%,28rem)}.appshot.wide img{border:0;border-radius:0}.pending{padding:.36rem .6rem;border:1px dashed #805011;color:#57380d;background:#fff6e9;font-size:1rem}@media print{.appshot{width:3.6cm}.appshot.wide{width:8cm}}</style><script id="lenis-script" src="https://unpkg.com/lenis@1.3.28/dist/lenis.min.js" async></script></head>
-<body><header class="book-top"><p class="book-title">高速公路 1968｜拍攝腳本</p><a href="#timeline">回目錄</a></header>
-<main class="book-viewport" id="book" aria-label="1968 拍攝腳本故事書"><div class="book-track" id="book-track">
-<section class="book-page intro" id="timeline" data-label="封面與目錄" aria-labelledby="cover-title"><div class="page-wrap"><div class="cover-grid"><div class="cover"><p class="cover-stamp">高速公路 1968 APP｜交通部審閱用拍攝腳本</p><h1 id="cover-title" tabindex="-1">你剛剛也說快了</h1><p>朋友已在台北等，兩人的車卻塞在半路。副駕用 1968 查清楚前面怎麼了，找得到休息站，也找得到自己的車。</p><p class="cover-runtime">00:00–04:20 · 7 場 · 35 鏡 · 16:9</p><a class="start-link" href="#scene-1">開始閱讀 →</a><p class="read-note">用左右方向鍵或下方按鈕翻頁，手機可左右滑。每頁往下看完整分鏡、台詞和現場拍攝指示。</p></div>
+.appshots{display:flex;flex-wrap:wrap;gap:.75rem;margin:.65rem 0 0;align-items:flex-start}.appshot{margin:0;width:min(100%,12.1rem)}.appshot a{display:block}.appshot img{display:block;width:100%;height:auto;border:4px solid #17334d;border-radius:.9rem;background:#17334d}.appshot figcaption{font-size:.98rem;line-height:1.45;margin:.3rem 0 0}.appshot.wide{width:min(100%,28rem)}.appshot.wide img{border:0;border-radius:0}.pending{padding:.36rem .6rem;border:1px dashed #805011;color:#57380d;background:#fff6e9;font-size:1rem}@media print{.appshot{width:3.6cm}.appshot.wide{width:8cm}}
+:root{--rail:#0b223c;--gold:#ffcf81;--control:#173b5d}
+.story-top,.turn-side,.story-bottom{display:none}
+.gsap-book body{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:var(--rail)}
+.gsap-book .story-top{display:block;padding:.48rem clamp(.65rem,2vw,1.6rem) .6rem;border-bottom:1px solid #5d7792;color:white}
+.topline{display:flex;justify-content:space-between;gap:.7rem;align-items:baseline;max-width:78rem;margin:0 auto .43rem}.topline b{font-size:1.02rem}.page-pos{white-space:nowrap;font-size:.91rem;color:#d6e6f6}
+.chapters{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:.28rem;max-width:78rem;margin:auto}.chapters a{display:block;text-align:center;padding:.33rem .12rem;border:1px solid #6b87a2;color:white;text-decoration:none;font-size:clamp(.82rem,1.5vw,1rem);font-weight:740;white-space:nowrap}.chapters a:hover{background:#214e76}.chapters a[aria-current="page"]{background:var(--gold);color:var(--rail);border-color:var(--gold)}
+.mobile-jump{display:none}.mobile-jump select{font:inherit;background:white;color:var(--rail);width:100%;min-width:0;padding:.28rem;border:1px solid #aebfd4;border-radius:0}
+.gsap-book .stage-shell{display:grid;grid-template-columns:clamp(3.9rem,6vw,5.35rem) minmax(0,1fr) clamp(3.9rem,6vw,5.35rem);min-height:0;padding:.55rem 0 .72rem}
+.gsap-book .turn-side{display:flex;justify-content:center;align-items:center;padding:0 .33rem}
+.turn-button{min-height:44px;background:var(--control);border:1px solid #7390ad;color:white;font-weight:800;cursor:pointer;line-height:1.22}.turn-button:hover:not(:disabled){background:#22517c}.turn-button:disabled{cursor:default;background:#153049;color:#c8daeb;border-color:#65809b}.turn-button[data-turn="1"]:not(:disabled){background:var(--gold);border-color:var(--gold);color:var(--rail)}.turn-side .turn-button{display:grid;justify-items:center;gap:.25rem;width:100%;padding:.6rem .16rem;font-size:.83rem}.turn-side .turn-button span:first-child{font-size:1.64rem}
+.turn-button:focus-visible,.chapters a:focus-visible,.mobile-jump select:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.gsap-book .book-viewport{min-width:0;min-height:0;position:relative;overflow:hidden;background:#fff;touch-action:pan-y;box-shadow:0 5px 30px #06122299}
+.gsap-book .book-track{position:relative;width:100%;height:100%}.gsap-book .book-page{display:none;position:absolute;inset:0;width:100%;height:100%;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;border:0;touch-action:pan-y}.gsap-book .book-page.in-view{display:block;z-index:2}.gsap-book .book-page.leaving{display:block;z-index:1;pointer-events:none}
+.gsap-book .page-wrap{padding-top:clamp(1rem,3vw,2.1rem)}.cover .read-note{font-size:.99rem}
+@media(max-width:720px){.gsap-book .story-top{padding:.4rem .63rem}.topline{margin:0 0 .35rem}.topline b{font-size:.9rem}.topline .page-pos{display:none}.chapters{display:none}.mobile-jump{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.48rem;align-items:center;font-size:.94rem;font-weight:700}.gsap-book .stage-shell{grid-template-columns:minmax(0,1fr);padding:0}.gsap-book .turn-side{display:none}.gsap-book .story-bottom{display:grid;grid-template-columns:1fr auto 1fr;gap:.5rem;align-items:center;padding:.4rem .58rem max(.4rem,env(safe-area-inset-bottom));color:white;border-top:1px solid #5d7792}.story-bottom .turn-button{padding:.28rem .46rem;font-size:1rem}}
+@media print{.gsap-book body{display:block;height:auto;overflow:visible;background:white}.gsap-book .story-top,.gsap-book .story-bottom,.gsap-book .turn-side{display:none}.gsap-book .stage-shell,.gsap-book .book-viewport,.gsap-book .book-track{display:block;position:static;height:auto;overflow:visible;box-shadow:none}.gsap-book .book-page,.gsap-book .book-page.in-view,.gsap-book .book-page.leaving{display:block;position:static;height:auto;overflow:visible;transform:none!important;opacity:1!important;break-before:page}.gsap-book .book-page:first-child{break-before:auto}}
+</style><script id="gsap-script" src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js" async></script></head>
+<body><header class="story-top"><div class="topline"><b>高速公路 1968｜故事書審閱版</b><span class="page-pos" data-page-counter aria-live="polite">第 1／9 頁</span></div><nav class="chapters" aria-label="章節切換"><a class="chapter-link" href="#timeline" title="封面與目錄" aria-label="封面與目錄">目錄</a><a class="chapter-link" href="#scene-1" title="出發前｜她還在開玩笑" aria-label="出發前｜她還在開玩笑">出發前</a><a class="chapter-link" href="#scene-2" title="上路後｜第一次說「快了」" aria-label="上路後｜第一次說「快了」">上路</a><a class="chapter-link" href="#scene-3" title="塞住了｜她忍不住了" aria-label="塞住了｜她忍不住了">塞車</a><a class="chapter-link" href="#scene-4" title="弄清楚｜用 1968 查前面怎麼了" aria-label="弄清楚｜用 1968 查前面怎麼了">查路況</a><a class="chapter-link" href="#scene-5" title="先休息｜進湖口服務區" aria-label="先休息｜進湖口服務區">進湖口</a><a class="chapter-link" href="#scene-6" title="買到咖啡｜這次換男生急" aria-label="買到咖啡｜這次換男生急">找車</a><a class="chapter-link" href="#scene-7" title="找到車｜這次查了再說" aria-label="找到車｜這次查了再說">回到車上</a><a class="chapter-link" href="#review" title="送審校對與拍攝時程" aria-label="送審校對與拍攝時程">送審校對</a></nav><label class="mobile-jump" for="chapter-picker">跳到章節<select id="chapter-picker"><option value="timeline">封面與目錄</option><option value="scene-1">第 1 場 · 出發前｜她還在開玩笑</option><option value="scene-2">第 2 場 · 上路後｜第一次說「快了」</option><option value="scene-3">第 3 場 · 塞住了｜她忍不住了</option><option value="scene-4">第 4 場 · 弄清楚｜用 1968 查前面怎麼了</option><option value="scene-5">第 5 場 · 先休息｜進湖口服務區</option><option value="scene-6">第 6 場 · 買到咖啡｜這次換男生急</option><option value="scene-7">第 7 場 · 找到車｜這次查了再說</option><option value="review">送審校對與拍攝時程</option></select></label></header>
+<div class="stage-shell"><nav class="turn-side" aria-label="上一頁"><button type="button" class="turn-button" data-turn="-1" aria-label="上一頁"><span aria-hidden="true">←</span><span>上一頁</span></button></nav><main class="book-viewport" id="book" aria-label="1968 拍攝腳本故事書"><div class="book-track" id="book-track">
+<section class="book-page intro" id="timeline" data-label="封面與目錄" aria-labelledby="cover-title"><div class="page-wrap"><div class="cover-grid"><div class="cover"><p class="cover-stamp">高速公路 1968 APP｜交通部審閱用拍攝腳本</p><h1 id="cover-title" tabindex="-1">你剛剛也說快了</h1><p>朋友已在台北等，兩人的車卻塞在半路。副駕用 1968 查清楚前面怎麼了，找得到休息站，也找得到自己的車。</p><p class="cover-runtime">00:00–04:20 · 7 場 · 35 鏡 · 16:9</p><a class="start-link" href="#scene-1">開始閱讀 →</a><p class="read-note">上方可直接跳章。電腦用兩側按鈕或左右鍵翻頁，手機用底部按鈕或左右滑；在場景內往下滑可讀台詞和分鏡。</p></div>
 <nav class="contents" aria-label="故事書目錄"><h2>故事怎麼走</h2><ol class="route"><li><a href="#scene-1"><span class="route-no">1</span><span><b>出發前｜她還在開玩笑</b><small>出發前，女生開啟 1968 查台中到台北 101 的路況，兩人邊聊咖啡邊準備上路。</small></span><span class="route-time">00:00–00:36</span></a></li><li><a href="#scene-2"><span class="route-no">2</span><span><b>上路後｜第一次說「快了」</b><small>道路開始變慢。1968 行車輔助已開啟，女生第一次問路上還要多久。</small></span><span class="route-time">00:36–01:15</span></a></li><li><a href="#scene-3"><span class="route-no">3</span><span><b>塞住了｜她忍不住了</b><small>朋友已經在台北等，男生還是只說「快了」。女生等不住，頂了回去。</small></span><span class="route-time">01:15–01:53</span></a></li><li><a href="#scene-4"><span class="route-no">4</span><span><b>弄清楚｜用 1968 查前面怎麼了</b><small>收到 1968 行車提醒後，女生語音問路況，再看前方的即時影像。</small></span><span class="route-time">01:53–02:34</span></a></li><li><a href="#scene-5"><span class="route-no">5</span><span><b>先休息｜進湖口服務區</b><small>1968 提供替代道路資訊。女生再查湖口服務區的車位，兩人決定休息。</small></span><span class="route-time">02:34–03:08</span></a></li><li><a href="#scene-6"><span class="route-no">6</span><span><b>買到咖啡｜這次換男生急</b><small>車停妥後先在 1968 記車位。買完咖啡走出來，換男生想不起車停哪。</small></span><span class="route-time">03:08–03:57</span></a></li><li><a href="#scene-7"><span class="route-no">7</span><span><b>找到車｜這次查了再說</b><small>女生用 1968 找到車，再查到台北的行程，回朋友一個確定的消息。</small></span><span class="route-time">03:57–04:20</span></a></li><li><a href="#review"><span class="route-no">✓</span><span><b>送審校對與拍攝時程</b><small>官方素材、行車安全、字卡收音、場地和交付。</small></span></a></li></ol></nav></div>
 <section class="functions"><h2>1968 在故事裡做了什麼</h2><ul><li><b>出發前</b>　查台中到台北 101 的行程與路況，並開啟行車輔助。</li><li><b>遇到塞車</b>　收到寶山段通知，用 AI 語音問路況、看即時影像及替代道路。</li><li><b>到了湖口</b>　語音查車位、記下停車處，買完咖啡後再用尋車找到車。</li></ul><p class="read-note">分鏡為拍攝參考。實拍為台灣左駕，男生在車身左前，女生在右前。行車中由副駕操作，駕駛專心看路。</p></section></div></section>
 <section class="book-page chapter" id="scene-1" aria-labelledby="heading-1" data-label="出發前｜她還在開玩笑"><div class="page-wrap"><header class="scene-head"><p class="scene-time">第 1 場 <span>00:00–00:36 · 36 秒</span></p><h2 id="heading-1" tabindex="-1">出發前｜她還在開玩笑</h2><p class="scene-summary">兩人要從台中去台北 101。朋友在台北等他們，女生出發前先用 1968 看路況。</p></header><div class="spread"><div class="page-copy"><h3>逐鏡劇情 <span>5 鏡</span></h3><ol class="shots" start="1" aria-label="第 1 場逐鏡順序"><li class="shotline" id="shot-01"><div class="shot-time"><b>第 01 鏡</b><span>00:00–00:05</span><span>5 秒</span></div><div class="shot-story"><p><b>畫面</b> 車停妥。第一秒同時出現官方「高速公路 1968」識別與清楚的 App 首頁錄屏，接右前座女生自拍。</p><p class="sound"><b>台詞／聲音</b> 女「出發前，我先用 1968 看一下路況。」</p><div class="appshots"><figure class="appshot"><a href="assets/app/home.webp" target="_blank" rel="noopener"><img loading="lazy" width="540" height="1169" src="assets/app/home.webp" alt="1968 首頁與路況圖"></a><figcaption>首頁與路況圖</figcaption></figure></div></div></li><li class="shotline" id="shot-02"><div class="shot-time"><b>第 02 鏡</b><span>00:05–00:12</span><span>7 秒</span></div><div class="shot-story"><p><b>畫面</b> 1968 路況圖全畫面，讓觀眾先看清楚。再回女生自拍，她向左看男生。</p><p class="sound"><b>台詞／聲音</b> 女「中間停一下喔，我想喝熱咖啡。」男「你上次也是說喝熱的，結果喝我的冰的。」</p></div></li><li class="shotline" id="shot-03"><div class="shot-time"><b>第 03 鏡</b><span>00:12–00:18</span><span>6 秒</span></div><div class="shot-story"><p><b>畫面</b> 手機跳出朋友的訊息「你們出發了嗎？」女生回「要出發了！」</p><p class="sound"><b>台詞／聲音</b> 一聲短訊息音。朋友的文字同時做成大字幕。</p></div></li><li class="shotline" id="shot-04"><div class="shot-time"><b>第 04 鏡</b><span>00:18–00:28</span><span>10 秒</span></div><div class="shot-story"><p><b>畫面</b> 回到 1968。畫面顯示從台中到台北 101 的行程和沿途路況。</p><p class="sound"><b>台詞／聲音</b> 男「路線看了嗎？」女「我用 1968 查好了。前面有一段在施工。」</p><div class="appshots"><figure class="appshot"><a href="assets/app/route-plan.webp" target="_blank" rel="noopener"><img loading="lazy" width="540" height="1169" src="assets/app/route-plan.webp" alt="1968 行程規劃，台中到台北 101"></a><figcaption>行程規劃：台中到台北 101</figcaption></figure><figure class="appshot"><a href="assets/app/route-event.webp" target="_blank" rel="noopener"><img loading="lazy" width="540" height="1169" src="assets/app/route-event.webp" alt="1968 沿途施工事件"></a><figcaption>沿途施工事件（路段僅示意）</figcaption></figure></div></div></li><li class="shotline" id="shot-05"><div class="shot-time"><b>第 05 鏡</b><span>00:28–00:36</span><span>8 秒</span></div><div class="shot-story"><p><b>畫面</b> 女生在 1968 開啟行車輔助，錄屏停留一拍。她扣好安全帶，從右副駕往左拍到方向盤，再抬向前擋。</p><p class="sound"><b>台詞／聲音</b> 女「1968 的行車輔助也開好了。走吧。」留扣安全帶的聲音。</p><div class="appshots"><figure class="appshot"><a href="assets/app/route-result.webp" target="_blank" rel="noopener"><img loading="lazy" width="540" height="1169" src="assets/app/route-result.webp" alt="1968 行程結果與行車輔助按鈕"></a><figcaption>行程結果，點「行車輔助」</figcaption></figure></div></div></li></ol></div><aside class="page-art"><figure class="frame"><div class="still-window"><img loading="eager" width="1672" height="941" src="assets/review/scene-a.png?v=left-drive-v3" alt="未鏡像自拍朝後拍。畫面左是右前副駕女生，畫面右是左前駕駛男生。出發前她還笑著看他。"></div><figcaption><b>A｜拍攝示意</b> 未鏡像自拍朝後拍。畫面左是右前副駕女生，畫面右是左前駕駛男生。出發前她還笑著看他。</figcaption></figure><section class="crew"><h3>現場拍攝</h3><dl><dt>鏡位與剪接</dt><dd>右副駕未鏡像自拍，鏡頭朝後 → 從右座向左前拍方向盤與男生 → 副駕手機特寫 → 安全帶扣</dd><dt>畫面與操作</dt><dd>第一秒上正式識別，同一秒帶可讀的 1968 首頁，並讓女生說出「1968」。關閉前鏡頭鏡像輸出，並用副駕後鏡建立車身左側的方向盤和駕駛座。以中控和兩側車門確認接剪方向。路線規劃及行車輔助保留按下與結果的對應。</dd><dt>收音與節奏</dt><dd>人物左右兩軌分開收，保留前鏡頭換位的停頓和扣安全帶聲。</dd></dl></section></aside></div></div></section>
@@ -27,123 +44,99 @@
 <tr><th scope="row">行車畫面</th><td>行車時車窗外持續變化，核對真實路景、車流方向和車內畫面的連續性。</td></tr>
 <tr><th scope="row">服務區結尾</th><td>由湖口北站大廳走出，走合法人行動線再到停車格。避開違停車，逐格核對背景及可辨識車牌。</td></tr>
 </tbody></table><h3>拍攝與交付</h3><p>12/15 集中拍攝 4–5 小時，安排交通部與中間商現場回看。女演員已定，男演員待腳本確認後安排。12/18 交初稿，12/31 完成專案。寶山至湖口的實際轉場、官方錄屏及語音需先核准。片長為提案，參賽上限待確認。</p><p class="duration-note">各鏡時間為提案剪輯長度。正式交付秒數依核准素材、AI 實際語音及參賽上限微調。</p><a href="#timeline" class="back-link">回故事書目錄</a></div></section>
-</div></main><nav class="book-controls" aria-label="上一頁與下一頁"><button id="prev-page" type="button">← 上一頁</button><div class="book-status" aria-live="polite" aria-atomic="true"><strong id="page-counter">第 1／9 頁</strong><small id="page-label">封面與目錄</small></div><button class="next-page" id="next-page" type="button">下一頁 →</button></nav><script>
+</div></main><nav class="turn-side" aria-label="下一頁"><button type="button" class="turn-button" data-turn="1" aria-label="下一頁"><span aria-hidden="true">→</span><span>下一頁</span></button></nav></div><nav class="story-bottom" aria-label="手機翻頁"><button class="turn-button" type="button" data-turn="-1">← 上一頁</button><output class="page-pos" data-page-counter aria-live="polite">第 1／9 頁</output><button class="turn-button" type="button" data-turn="1">下一頁 →</button></nav><script>
 (() => {
-  const viewport = document.getElementById("book");
-  const track = document.getElementById("book-track");
-  const pages = Array.from(track.querySelectorAll(".book-page"));
-  const prev = document.getElementById("prev-page");
-  const next = document.getElementById("next-page");
-  const counter = document.getElementById("page-counter");
-  const label = document.getElementById("page-label");
+  const screen = document.getElementById("book");
+  const pages = [...document.querySelectorAll("#book-track > .book-page")];
+  const tabs = [...document.querySelectorAll(".chapter-link")];
+  const select = document.getElementById("chapter-picker");
+  const turns = [...document.querySelectorAll("[data-turn]")];
+  const count = [...document.querySelectorAll("[data-page-counter]")];
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let active = 0, pending = null, settleTimer, recoveryTimer, lenis = null, serial = 0;
-  const bound = i => Math.min(pages.length - 1, Math.max(0, i));
-  const pageOffset = i => i * viewport.clientWidth;
-  const nearest = () => bound(Math.round(viewport.scrollLeft / Math.max(1, viewport.clientWidth)));
-  const byHash = hash => {
-    const id = hash.replace(/^#/, "");
-    const destination = document.getElementById(id);
-    return pages.indexOf(destination?.closest(".book-page"));
-  };
-  function status(i) {
-    active = i;
-    prev.disabled = i === 0;
-    next.disabled = i === pages.length - 1;
-    counter.textContent = "第 " + (i + 1) + "／" + pages.length + " 頁";
-    label.textContent = pages[i].dataset.label;
+  let active = 0, tween = null, swipe = null, lastWheel = -1000;
+  const byId = id => pages.indexOf(document.getElementById(id)?.closest(".book-page"));
+  const engine = () => window.gsap;
+  function reset() {
+    pages.forEach((page, n) => {
+      page.classList.toggle("in-view", n === active);
+      page.classList.remove("leaving");
+      page.inert = n !== active;
+      page.style.removeProperty("transform");
+      page.style.removeProperty("opacity");
+    });
   }
-  function finish(i, focus, hash) {
-    clearTimeout(recoveryTimer);
-    pending = null;
-    status(i);
-    pages.forEach((page, n) => { page.inert = n !== i; });
-    if (hash) history.replaceState(null, "", "#" + hash);
-    if (focus) pages[i].querySelector("h1, h2")?.focus({preventScroll:true});
+  function ui() {
+    tabs.forEach((tab,n) => {
+      if(n === active) tab.setAttribute("aria-current","page");
+      else tab.removeAttribute("aria-current");
+    });
+    select.value = pages[active].id;
+    count.forEach(el => { el.textContent = "第 " + (active+1) + "／" + pages.length + " 頁"; });
+    turns.forEach(b => { b.disabled = Number(b.dataset.turn) < 0 ? active === 0 : active === pages.length-1; });
   }
-  function go(target, options = {}) {
-    clearTimeout(settleTimer);
-    clearTimeout(recoveryTimer);
-    const i = bound(target);
-    const run = ++serial;
-    const hash = options.hash === false ? null : (options.hash || pages[i].id);
-    const done = () => { if (run === serial) finish(i, options.focus, hash); };
-    const x = pageOffset(i);
-    if (Math.abs(viewport.scrollLeft - x) < 1 || options.immediate || reduce.matches) {
-      if (lenis) lenis.scrollTo(x, {immediate:true,force:true});
-      else viewport.scrollLeft = x;
-      done();
-      return;
-    }
-    pending = i;
-    pages[i].inert = false;
-    status(i);
-    if (lenis) lenis.scrollTo(x, {duration:.65,force:true,onComplete:done});
-    else viewport.scrollTo({left:x,behavior:"smooth"});
-    recoveryTimer = setTimeout(() => {
-      if (run !== serial) return;
-      if (lenis) lenis.scrollTo(x,{immediate:true,force:true});
-      else viewport.scrollLeft = x;
-      done();
-    }, 1000);
+  function turn(request, opts = {}) {
+    const n = Math.max(0, Math.min(request, pages.length - 1));
+    if (!Number.isFinite(n)) return;
+    const before = active, old = pages[before];
+    if (tween) { tween.kill(); tween = null; reset(); }
+    active = n;
+    const incoming = pages[n], hash = opts.id || incoming.id;
+    incoming.classList.add("in-view");
+    incoming.inert = false;
+    const item = document.getElementById(hash);
+    incoming.scrollTop = item && item !== incoming ? item.getBoundingClientRect().top - incoming.getBoundingClientRect().top + incoming.scrollTop - 10 : 0;
+    ui();
+    if (!opts.silent) history.replaceState(null, "", "#" + hash);
+    const finish = () => {
+      tween = null;
+      reset();
+      if(opts.focus) incoming.querySelector("h1,h2")?.focus({preventScroll:true});
+    };
+    if (before === n || opts.instant || reduce.matches || !engine()) { finish(); return; }
+    old.classList.remove("in-view"); old.classList.add("leaving"); old.inert = true;
+    const sign = Math.sign(n - before);
+    tween = engine().timeline({defaults:{duration:.56,ease:"power3.inOut"},onComplete:finish});
+    tween.fromTo(incoming,{xPercent:sign*100},{xPercent:0},0);
+    tween.fromTo(old,{xPercent:0,opacity:1},{xPercent:-sign*20,opacity:.78},0);
   }
-  function connectLenis() {
-    if (!window.Lenis || reduce.matches || lenis) return;
-    try {
-      lenis = new window.Lenis({
-        wrapper:viewport, content:track, eventsTarget:viewport,
-        orientation:"horizontal", gestureOrientation:"horizontal",
-        autoRaf:true, smoothWheel:true, syncTouch:false,
-        virtualScroll: ({deltaX,deltaY,event}) => event.type === "wheel" && Math.abs(deltaX) > Math.abs(deltaY)
-      });
-      viewport.dataset.scrollEngine = "lenis";
-    } catch {
-      viewport.dataset.scrollEngine = "native";
-    }
-  }
-  document.documentElement.classList.add("book-ready");
-  viewport.dataset.scrollEngine = "native";
-  connectLenis();
-  document.getElementById("lenis-script").addEventListener("load", connectLenis);
-  const first = byHash(location.hash);
-  go(first < 0 ? 0 : first, {immediate:true,hash:false});
-  if (location.hash.startsWith("#shot-")) {
-    const shot = document.getElementById(location.hash.slice(1));
-    if (shot) pages[active].scrollTop = shot.offsetTop - pages[active].offsetTop - 12;
-  }
-  prev.addEventListener("click", () => go((pending ?? active)-1));
-  next.addEventListener("click", () => go((pending ?? active)+1));
-  document.addEventListener("click", event => {
-    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
-    const anchor = event.target.closest("a[href^='#']");
-    if (!anchor) return;
-    const i = byHash(anchor.hash);
-    if (i < 0) return;
+  document.documentElement.classList.add("gsap-book");
+  const mark = () => { screen.dataset.animationEngine = engine() ? "gsap" : "instant"; };
+  document.getElementById("gsap-script").addEventListener("load",mark);
+  mark();
+  const id = location.hash.slice(1), start = byId(id);
+  turn(start < 0 ? 0 : start,{instant:true,silent:true,id});
+  turns.forEach(b => b.addEventListener("click",() => turn(active+Number(b.dataset.turn))));
+  select.addEventListener("change",() => turn(byId(select.value)));
+  document.addEventListener("click",event => {
+    const link = event.target.closest("a[href^='#']");
+    if(!link || event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || event.button !== 0) return;
+    const id = link.hash.slice(1), n = byId(id);
+    if(n < 0) return;
     event.preventDefault();
-    go(i, {focus:true,hash:anchor.hash.slice(1)});
+    turn(n,{id,focus:!link.classList.contains("chapter-link")});
   });
-  document.addEventListener("keydown", event => {
-    if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
-        event.target.closest?.("textarea,input,select,[contenteditable]")) return;
-    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
-      event.preventDefault();
-      go((pending ?? active)+(event.key === "ArrowRight" ? 1 : -1));
-    }
+  document.addEventListener("keydown",event => {
+    if(event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || event.target.closest?.("input,textarea,select,[contenteditable]")) return;
+    if(event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();turn(active+(event.key === "ArrowRight" ? 1 : -1));
   });
-  viewport.addEventListener("scroll", () => {
-    if (pending !== null) return;
-    clearTimeout(settleTimer);
-    settleTimer = setTimeout(() => go(nearest()), 190);
-  }, {passive:true});
-  window.addEventListener("hashchange", () => {
-    const i = byHash(location.hash);
-    if (i >= 0) go(i, {hash:false});
+  screen.addEventListener("pointerdown",event => {
+    if(event.pointerType === "touch" && !event.target.closest("a,button,select")) swipe={id:event.pointerId,x:event.clientX,y:event.clientY};
   });
-  window.addEventListener("resize", () => { lenis?.resize(); go(pending ?? active,{immediate:true,hash:false}); });
-  reduce.addEventListener("change", () => {
-    if (reduce.matches && lenis) { lenis.destroy(); lenis = null; viewport.dataset.scrollEngine = "native"; }
-    else connectLenis();
-    go(pending ?? active, {immediate:true,hash:false});
+  screen.addEventListener("pointercancel",() => { swipe = null; });
+  screen.addEventListener("pointerup",event => {
+    if(swipe?.id !== event.pointerId) return;
+    const dx=event.clientX-swipe.x,dy=event.clientY-swipe.y; swipe=null;
+    if(Math.abs(dx)>=54 && Math.abs(dx)>1.3*Math.abs(dy)) turn(active+(dx<0?1:-1));
   });
+  screen.addEventListener("wheel",event => {
+    const delta=event.shiftKey&&!event.deltaX?event.deltaY:event.deltaX;
+    if(!delta || (!event.shiftKey&&Math.abs(delta)<=Math.abs(event.deltaY))) return;
+    event.preventDefault();
+    if(tween || performance.now()-lastWheel<650) return;
+    lastWheel=performance.now();turn(active+(delta>0?1:-1));
+  },{passive:false});
+  window.addEventListener("hashchange",() => {const id=location.hash.slice(1),n=byId(id);if(n>=0)turn(n,{silent:true,id});});
+  reduce.addEventListener("change",() => { if(reduce.matches&&tween){tween.kill();tween=null;reset();} });
 })();
 </script></body></html>
